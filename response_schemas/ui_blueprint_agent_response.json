@@ -1,0 +1,44 @@
+{
+  "agent_id": "69a0cfdbd11bf64d49c05412",
+  "agent_name": "UI Blueprint Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "has_ui": {"type": "boolean"},
+          "blueprint": {
+            "type": "object",
+            "properties": {
+              "component_type": {"type": "string"},
+              "title": {"type": "string"},
+              "data": {"type": "string"},
+              "layout": {"type": "string"},
+              "animation": {"type": "string"}
+            },
+            "required": ["component_type", "title", "data", "layout", "animation"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["has_ui", "blueprint"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response": {
+    "has_ui": true,
+    "blueprint": {
+      "component_type": "weather_card",
+      "title": "Current Weather",
+      "data": "{\"temperature\":\"72°F\",\"conditions\":\"Partly Cloudy\",\"humidity\":\"45%\",\"wind\":\"8 mph NW\",\"forecast\":[{\"day\":\"Tomorrow\",\"high\":\"75°F\",\"low\":\"58°F\",\"icon\":\"sun\"},{\"day\":\"Wednesday\",\"high\":\"68°F\",\"low\":\"54°F\",\"icon\":\"cloud\"}]}",
+      "layout": "compact",
+      "animation": "scale_fade"
+    }
+  }
+}

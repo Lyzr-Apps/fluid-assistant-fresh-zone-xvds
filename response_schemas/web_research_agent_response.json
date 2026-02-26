@@ -1,0 +1,29 @@
+{
+  "agent_id": "69a0cfc772b5c63767f119e1",
+  "agent_name": "Web Research Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "research_result": {"type": "string"},
+          "sources": {"type": "string"},
+          "data_type": {"type": "string"}
+        },
+        "required": ["research_result", "sources", "data_type"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response": {
+    "research_result": "Current weather in San Francisco: 65°F, partly cloudy with winds from the west at 12 mph. Expected high of 68°F today with a low of 55°F tonight. No precipitation expected for the next 48 hours.",
+    "sources": "https://weather.com/sf, https://openweathermap.org/city/sf",
+    "data_type": "weather"
+  }
+}

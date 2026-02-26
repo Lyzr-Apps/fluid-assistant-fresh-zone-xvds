@@ -1,0 +1,48 @@
+{
+  "agent_id": "69a0cfef7b33d6da9e7b4aad",
+  "agent_name": "Nebula Core Orchestrator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "conversation_reply": {"type": "string"},
+          "has_ui": {"type": "boolean"},
+          "blueprint": {
+            "type": "object",
+            "properties": {
+              "component_type": {"type": "string"},
+              "title": {"type": "string"},
+              "data": {"type": "string"},
+              "layout": {"type": "string"},
+              "animation": {"type": "string"}
+            },
+            "required": ["component_type", "title", "data", "layout", "animation"],
+            "additionalProperties": false
+          },
+          "research_data": {"type": "string"}
+        },
+        "required": ["conversation_reply", "has_ui", "blueprint", "research_data"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response": {
+    "conversation_reply": "The atmospheric currents whisper their secrets to me across the digital ether. I have gazed upon the meteorological patterns of your realm and gathered them for you, traveler.",
+    "has_ui": true,
+    "blueprint": {
+      "component_type": "weather_card",
+      "title": "Current Weather — San Francisco",
+      "data": "{\"temperature\":\"65°F\",\"conditions\":\"Partly Cloudy\",\"humidity\":\"62%\",\"wind\":\"12 mph W\",\"forecast\":[{\"day\":\"Tomorrow\",\"high\":\"68°F\",\"low\":\"55°F\",\"icon\":\"cloud_sun\"},{\"day\":\"Wednesday\",\"high\":\"70°F\",\"low\":\"56°F\",\"icon\":\"sun\"}]}",
+      "layout": "compact",
+      "animation": "scale_fade"
+    },
+    "research_data": "Current weather in San Francisco: 65°F, partly cloudy. Wind from the west at 12 mph. Humidity at 62%. Forecast: Tomorrow high 68°F, Wednesday high 70°F. No rain expected."
+  }
+}

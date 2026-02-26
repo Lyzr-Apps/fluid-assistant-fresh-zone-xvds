@@ -1,0 +1,31 @@
+{
+  "agent_id": "69a0cfc7c60d82b8927ff136",
+  "agent_name": "Intent & Conversation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "conversation_reply": {"type": "string"},
+          "requires_ui": {"type": "boolean"},
+          "intent_category": {"type": "string"},
+          "context_summary": {"type": "string"}
+        },
+        "required": ["conversation_reply", "requires_ui", "intent_category", "context_summary"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response": {
+    "conversation_reply": "Ah, the cosmos stirs with your question. The weather patterns on this pale blue dot shift endlessly, like the tides of a distant nebula...",
+    "requires_ui": true,
+    "intent_category": "information_request",
+    "context_summary": "User is requesting current weather information for their location."
+  }
+}
